@@ -1,0 +1,34 @@
+rm_id,rm_name,region,desk,start_date
+RM-001,Ingrid Silva,North America,Private Wealth,2020-08-18
+RM-002,Yuki Schmidt,EMEA,Institutional Sales,2007-02-17
+RM-003,Hiroshi Tanaka,APAC,Prime Brokerage,2004-09-17
+RM-004,Mary Tanaka,LATAM,Institutional Sales,2009-03-20
+RM-005,Ravi Chen,North America,Institutional Sales,2020-01-22
+RM-006,Rafael Ivanova,EMEA,Institutional Sales,2014-01-27
+RM-007,Diego Sato,APAC,Private Wealth,2021-01-07
+RM-008,Mateo Haddad,LATAM,Corporate Banking,2010-03-26
+RM-009,Olivia Khan,North America,Corporate Banking,2006-04-17
+RM-010,Sofia Costa,EMEA,Private Wealth,2012-01-19
+RM-011,Omar Williams,APAC,Private Wealth,2020-05-13
+RM-012,Leila Silva,LATAM,Prime Brokerage,2005-10-07
+RM-013,Nadia Ahmed,North America,Corporate Banking,2016-12-12
+RM-014,Noah Muller,EMEA,Private Wealth,2018-10-31
+RM-015,Lucas Ahmed,APAC,Private Wealth,2023-03-08
+RM-016,Lucas Okafor,LATAM,Prime Brokerage,2010-03-27
+RM-017,Leila Singh,North America,Institutional Sales,2012-04-20
+RM-018,Omar Khan,EMEA,Corporate Banking,2019-09-28
+RM-019,Victor Muller,APAC,Institutional Sales,2015-12-24
+RM-020,Chloe Rossi,LATAM,Prime Brokerage,2012-07-05
+RM-021,Yuki Lopez,North America,Corporate Banking,2022-11-26
+RM-022,Aisha Lopez,EMEA,Private Wealth,2022-01-20
+RM-023,Ethan Wilson,APAC,Corporate Banking,2005-06-26
+RM-024,Fatima Brown,LATAM,Institutional Sales,2018-09-13
+RM-025,Grace Wilson,North America,Prime Brokerage,2007-03-16
+RM-026,Arjun Johnson,EMEA,Institutional Sales,2020-09-15
+RM-027,Nadia Williams,APAC,Prime Brokerage,2024-02-19
+RM-028,Diego Wilson,LATAM,Corporate Banking,2008-12-01
+RM-029,Liam Berg,North America,Private Wealth,2020-12-13
+RM-030,Aisha Silva,EMEA,Institutional Sales,2018-01-27
+RM-031,Mateo Haddad,APAC,Private Wealth,2012-08-18
+RM-032,Kenji Murphy,LATAM,Corporate Banking,2016-05-29
+RM-033,James Silva,North America,Corporate Banking,2021-03-28
