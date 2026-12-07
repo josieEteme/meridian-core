@@ -1,18 +1,17 @@
-package com.meridian;
+package com.meridian.core;
 
 import java.util.ArrayList;
 
 public class CSVParser {
 
-    public static boolean inQuotes = false;
-    private static ArrayList<String> fields = new ArrayList<>(); 
-    private static StringBuilder str = new StringBuilder(); 
-
     public static ArrayList<String> parseLine(String line){
+        
+        ArrayList<String> fields = new ArrayList<>(); 
+        boolean inQuotes = false;
+        StringBuilder str = new StringBuilder(); 
 
         for(int i = 0; i < line.length(); i++){
             char cur = line.charAt(i);
-
             if( cur == '"'){
                 inQuotes = !inQuotes; 
             } 
@@ -24,6 +23,15 @@ public class CSVParser {
                 str.append(cur);
             }
         }
+
+        fields.add(str.toString());
+
+        //System.out.println("TOTAL FIELDS: " + fields.size());
+
+        // for (int i = 0; i < fields.size(); i++) {
+        //     System.out.println("INDEX " + i + ": [" + fields.get(i) + "]");
+        // }
+
         return fields;
     }
 }
