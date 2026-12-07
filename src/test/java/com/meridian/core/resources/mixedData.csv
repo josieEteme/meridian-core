@@ -1,0 +1,13 @@
+client_id,client_name,client_type,account_type,account_status,region,country,email,phone,date_of_birth,registration_date,risk_profile,portfolio_value_usd,relationship_manager_id,kyc_status,kyc_review_date
+MCM-000301,Jordan Avery,Individual,Brokerage,Active,North America,United States,jordan.avery@example.com,+1-410-555-0301,1985-04-12,2024-01-27,Moderate,15000.00,,Verified,2026-08-17
+MCM-000302,Missing Dob,Individual,Brokerage,Active,North America,United States,missing.dob@example.com,+1-410-555-0302,,2024-01-27,Moderate,1000.00,,Verified,2026-08-17
+MCM-000303,Northwind Capital LLC,Corporate,Custody,Active,North America,Canada,compliance@northwindcapital.com,+1-416-555-0303,,2021-05-01,Moderate,1250000.00,RM-020,Verified,2025-03-10
+MCM-000304,Country Region Mismatch,Individual,Brokerage,Active,LATAM,France,mismatch@example.com,+33-155-555-0304,1985-04-12,2024-01-27,Moderate,1000.00,,Verified,2026-08-17
+MCM-000305,Harbor Family Trust,Trust,Managed Portfolio,Inactive,EMEA,United Kingdom,office@harborfamilytrust.com,+44-207-555-0305,,2022-09-14,Conservative,500000.00,RM-005,Verified,2024-06-01
+MCM-000306,Retirement Trust,Trust,Retirement,Active,EMEA,United Kingdom,retire.trust@example.com,+44-207-555-0306,,2024-01-27,Conservative,1000.00,,Verified,2026-08-17
+MCM-000307,Sofia Alvarez,Individual,Brokerage,Pending,LATAM,Chile,sofia.alvarez@example.com,+56-221-555-0307,1995-11-30,2026-11-01,Moderate,0.00,,Pending,
+MCM-000308,Bad Formats,Individual,Brokerage,Active,North America,United States,jordan@@example,4105550308,1985-04-12,2024-01-27,Moderate,1000.00,,Verified,2026-08-17
+"MCM-000309","Smith, Jones & Partners LLC",Corporate,Brokerage,Active,EMEA,Switzerland,info@smithjones.com,+41-445-555-0309,,2019-04-02,Aggressive,310500.75,RM-003,Verified,2026-02-02
+MCM-000310,Stale Kyc,Corporate,Custody,Active,North America,Canada,stale.kyc@example.com,+1-416-555-0310,,2021-05-01,Moderate,1000.00,,Verified,2022-01-10
+MCM-000311,Priya Nair,Individual,Margin,Active,APAC,Singapore,priya.nair@example.com,+65-655-501-0311,1980-03-12,2023-02-20,Aggressive,82000.50,,Verified,2026-01-15
+MCM-000301,Duplicate Of First,Individual,Brokerage,Active,North America,United States,dup.first@example.com,+1-410-555-0312,1985-04-12,2024-01-27,Moderate,1000.00,,Verified,2026-08-17

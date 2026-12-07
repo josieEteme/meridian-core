@@ -1,0 +1,11 @@
+client_id,client_name,client_type,account_type,account_status,region,country,email,phone,date_of_birth,registration_date,risk_profile,portfolio_value_usd,relationship_manager_id,kyc_status,kyc_review_date
+MCM-000001,Jordan Avery,Individual,Brokerage,Active,North America,United States,jordan.avery@example.com,+1-410-555-0101,1985-04-12,2024-01-27,Moderate,15000.00,,Verified,2026-08-17
+MCM-000002,Northwind Capital LLC,Corporate,Custody,Active,North America,Canada,compliance@northwindcapital.com,+1-416-555-0102,,2021-05-01,Moderate,1250000.00,RM-020,Verified,2025-03-10
+MCM-000003,Harbor Family Trust,Trust,Managed Portfolio,Inactive,EMEA,United Kingdom,office@harborfamilytrust.com,+44-207-555-0103,,2022-09-14,Conservative,500000.00,RM-005,Verified,2024-06-01
+MCM-000004,Priya Nair,Individual,Margin,Active,APAC,Singapore,priya.nair@example.com,+65-655-501-0104,1980-03-12,2023-02-20,Aggressive,82000.50,,Verified,2026-01-15
+MCM-000005,Lena Fischer,Individual,Retirement,Suspended,EMEA,Germany,lena.fischer@example.com,,1990-09-03,2024-07-08,Conservative,42000.00,,Expired,2024-01-10
+MCM-000006,Oakmont Legacy Trust,Trust,Custody,Active,LATAM,Brazil,finance@oakmontlegacy.com,+55-347-617-2880,,2024-01-27,Conservative,2694275.96,RM-020,Verified,2026-08-17
+MCM-000007,Sofia Alvarez,Individual,Brokerage,Pending,LATAM,Chile,sofia.alvarez@example.com,+56-221-555-0107,1995-11-30,2026-11-01,Moderate,0.00,,Pending,
+MCM-000008,Meridian Pension Fund,Institutional,Managed Portfolio,Active,APAC,Japan,ops@meridianpension.com,+81-355-555-0108,,2020-06-15,Moderate,9800000.00,RM-012,Verified,2025-11-20
+MCM-000009,"Smith, Jones & Partners LLC",Corporate,Brokerage,Active,EMEA,Switzerland,info@smithjones.com,+41-445-555-0109,,2019-04-02,Aggressive,310500.75,RM-003,Verified,2026-02-02
+MCM-000010,Turning Eighteen,Individual,Brokerage,Active,North America,Mexico,turning.eighteen@example.com,+52-555-555-0110,2006-01-27,2024-01-27,Moderate,1000.00,,Verified,2023-12-01

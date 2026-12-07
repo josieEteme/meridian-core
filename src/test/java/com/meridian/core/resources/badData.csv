@@ -1,0 +1,19 @@
+client_id,client_name,client_type,account_type,account_status,region,country,email,phone,date_of_birth,registration_date,risk_profile,portfolio_value_usd,relationship_manager_id,kyc_status,kyc_review_date
+,,,,,,,,,,,,,,,
+MCM-000102,Missing Dob,Individual,Brokerage,Active,North America,United States,missing.dob@example.com,+1-410-555-0102,,2024-01-27,Moderate,1000.00,,Verified,2026-08-17
+MCM-000103,Corporate With Dob LLC,Corporate,Custody,Active,North America,Canada,corp.dob@example.com,+1-416-555-0103,1985-04-12,2024-01-27,Moderate,1000.00,,Verified,2026-08-17
+MCM-000104,Bad Enums,Individual,Savings,Closed,Antarctica,Narnia,bad.enums@example.com,+1-410-555-0104,1985-04-12,2024-01-27,Reckless,1000.00,,Approved,2026-08-17
+MCM-12,Bad Formats,Individual,Brokerage,Active,North America,United States,jordan@@example,4105550105,1985-04-12,2024-13-45,Moderate,1000.00,RM-12,Verified,08/17/2026
+MCM-000106,Country Region Mismatch,Individual,Brokerage,Active,LATAM,France,mismatch@example.com,+33-155-555-0106,1985-04-12,2024-01-27,Moderate,1000.00,,Verified,2026-08-17
+MCM-000107,Under Eighteen,Individual,Brokerage,Active,North America,United States,under18@example.com,+1-410-555-0107,2010-06-15,2024-01-27,Moderate,1000.00,,Verified,2026-08-17
+MCM-000108,Retirement Trust,Trust,Retirement,Active,EMEA,United Kingdom,retire.trust@example.com,+44-207-555-0108,,2024-01-27,Conservative,1000.00,,Verified,2026-08-17
+MCM-000109,Margin Conservative,Individual,Margin,Active,APAC,Singapore,margin.cons@example.com,+65-655-501-0109,1980-03-12,2024-01-27,Conservative,1000.00,,Verified,2026-08-17
+MCM-000110,Stale Kyc,Corporate,Custody,Active,North America,Canada,stale.kyc@example.com,+1-416-555-0110,,2021-05-01,Moderate,1000.00,,Verified,2022-01-10
+MCM-000111,Future Registration,Individual,Brokerage,Active,North America,United States,future.reg@example.com,+1-410-555-0111,1985-04-12,2026-12-15,Moderate,1000.00,,Verified,2026-08-17
+MCM-000112,Pending Nonzero,Individual,Brokerage,Pending,North America,United States,pending.nonzero@example.com,+1-410-555-0112,1985-04-12,2026-11-01,Moderate,15000.00,,Pending,
+MCM-000113,Negative Portfolio,Individual,Brokerage,Active,North America,United States,neg.portfolio@example.com,+1-410-555-0113,1985-04-12,2024-01-27,Moderate,-5.00,,Verified,2026-08-17
+MCM-000114,One Decimal Portfolio,Individual,Brokerage,Active,North America,United States,one.decimal@example.com,+1-410-555-0114,1985-04-12,2024-01-27,Moderate,15000.5,,Verified,2026-08-17
+MCM-000115,Unknown Rm,Individual,Brokerage,Active,North America,United States,unknown.rm@example.com,+1-410-555-0115,1985-04-12,2024-01-27,Moderate,1000.00,RM-999,Verified,2026-08-17
+MCM-000116,Verified Missing Review,Individual,Brokerage,Active,North America,United States,missing.review@example.com,+1-410-555-0116,1985-04-12,2024-01-27,Moderate,1000.00,,Verified,
+MCM-000118,Many Broken Rules,Trust,Retirement,Active,North America,France,bad-email,+1-410-555-0118,1985-04-12,2024-01-27,Moderate,1000.00,,Verified,2021-01-01
+MCM-000119,Too Few Fields,Individual,Brokerage,Active
