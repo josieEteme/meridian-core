@@ -1,25 +1,29 @@
-package com.meridian;
+package com.meridian.core;
 
 import java.util.regex.Pattern;
 import java.util.Optional;
 import java.time.LocalDate;
 import java.math.BigDecimal;
 
-public class ClientRecord {
+//RECORD CLIENT RECORD --> Record over class because this will represent a valid record and should be immutable. And because this is just data no state changes or real behavior to understand
+public record ClientRecord ( 
 
-    //Schema model  
-
-    public final Pattern EMAIL_PATTERN = Pattern.compile("^[^@\\s]+@[^@\\s]+\\.[A-Za-z]{2,}$)");
-    public final Pattern PHONE_PATTERN = Pattern.compile("^\\+\\d{1,3}-\\d{3}-\\d{3}-\\d{4}$");
-    public final Pattern RELATIONSHIP_MANAGER_ID_PATTERN = Pattern.compile("^RM-\\d{3}$");
-    public final Pattern CLIENT_ID_PATTERN = Pattern.compile( "^MCM-\\d{6}$");
-
-
-    public LocalDate kycReviewDate;
-    public BigDecimal PortfolioValue;
-    Optional<String> ClientName;
-    public String RegistrationDate; 
-    public String DateOfBirth;
+    LocalDate kycReviewDate,
+    LocalDate DateOfBirth,
+    BigDecimal PortfolioValue,
+    String ClientName,
+    String RegistrationDate,
+    Region region,
+    Country country,
+    AccountType accountType,
+    ClientType clientType,
+    AccountStatus accountStatus, 
+    RiskProfile riskprofile,
+    KycStatus kycStatus,
+    String phone, 
+    String email,
+    String relationshipManagerId
+){
 
     //ENUMS
     public enum AccountType {
@@ -148,9 +152,9 @@ public class ClientRecord {
             return Optional.empty();
         }
 
-        public static Optional<Country> fromLabelAndRegion(String text, Region region) {
+        public static Optional<Country> fromLabelAndRegion(String text, String region) {
             for (Country c : values()) {
-                if (c.label.equals(text) && c.region == region) return Optional.of(c);
+                if (c.label.equals(text) && c.region.label().equals(region)) return Optional.of(c);
             }
             return Optional.empty();
         }
@@ -195,21 +199,11 @@ public class ClientRecord {
             return Optional.empty();
         }
     }
-
-    public String[] getFields() {
-        return new String[] {
-            "ClientID",
-            "ClientName",
-            "AccountType",
-            "ClientType",
-            "AccountStatus",
-            "Country",
-            "Region",
-            "RiskProfile",
-            "KycStatus",
-            "KycReviewDate",
-            "PortfolioValue",
-            "RelationshipManagerID"
-        };
-    }
+    
+    //REGEX PATTERN 
+    public static final Pattern EMAIL_PATTERN = Pattern.compile("^^[^@\\s]+@[^@\\s]+\\.[A-Za-z]{2,}$");
+    public static final Pattern PHONE_PATTERN = Pattern.compile("^\\+\\d{1,3}-\\d{3}-\\d{3}-\\d{4}$");
+    public static final Pattern RELATIONSHIP_MANAGER_ID_PATTERB = Pattern.compile("^RM-\\d{3}$");
+    public static final Pattern CLIENT_ID_PATTERN = Pattern.compile( "^MCM-\\d{6}$");
+    public static final Pattern PORTFOLIO_VALUE_PATTERN = Pattern.compile("^\\d+\\.\\d{2}$");
 }
