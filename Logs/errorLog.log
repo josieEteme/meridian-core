@@ -1,0 +1,44 @@
+2026-12-07 09:25:17 WARNING Malformed row 17: expected 16 fields but found 8 -> MCM-000654,Horizon Pension Trust,Institutional,Brokerage,Active,LATAM,Chile,finance@horizonpension.com
+2026-12-07 09:25:17 WARNING Malformed row 214: expected 16 fields but found 5 -> MCM-000544,Fatima Nguyen,Individual,Brokerage,Inactive
+2026-12-07 09:25:17 WARNING Malformed row 275: expected 16 fields but found 9 -> MCM-000107,Mia Wilson,Individual,Brokerage,Active,EMEA,United Arab Emirates,mia.wilson287@proton.me,+971-334-689-4744
+2026-12-07 09:25:17 WARNING Malformed row 497: expected 16 fields but found 5 -> MCM-001518,Hiroshi Singh,Individual,Brokerage,Active
+2026-12-07 09:25:17 WARNING Malformed row 729: expected 16 fields but found 10 -> MCM-000556,Jonas Wilson,Individual,Brokerage,Active,North America,Canada,jonas.wilson25@yahoo.com,+1-530-968-1358,1952-12-23
+2026-12-07 09:25:17 WARNING Malformed row 780: expected 16 fields but found 17 -> MCM-001108,Isabella Khan,Individual,Brokerage,Active,APAC,India,isabella.khan348@yahoo.com,+91-551-744-8041,1947-06-10,2020-08-22,Moderate,1141633.42,RM-015,Verified,2024-03-19,UNEXPECTED_VALUE
+2026-12-07 09:25:17 WARNING Malformed row 1133: expected 16 fields but found 17 -> MCM-001762,Apex, Asset Management 715,Institutional,Managed Portfolio,Active,North America,Mexico,admin@apexasset.com,+52-626-768-4994,,2023-04-12,Conservative,15166857.45,RM-013,Verified,2025-07-10
+2026-12-07 09:25:17 WARNING Malformed row 1251: expected 16 fields but found 4 -> MCM-001510,Cobalt Manufacturing SA 608,Corporate,Margin
+2026-12-07 09:25:17 WARNING Malformed row 1279: expected 16 fields but found 10 -> MCM-001783,Crescent Group plc 722,Corporate,Custody,Inactive,EMEA,United Kingdom,admin@crescentgroup.com,+44-820-933-2493,
+2026-12-07 09:25:17 WARNING Malformed row 1279: expected 16 fields but found 17 -> MCM-000875,Priya, Chen,Individual,Managed Portfolio,Active,North America,Mexico,priya.chen511@icloud.com,+52-997-419-1656,1949-12-25,2013-07-03,Aggressive,117408.27,RM-017,Verified,2026-11-09
+2026-12-07 09:25:17 WARNING Malformed row 1281: expected 16 fields but found 17 -> MCM-001567,Singh, Legacy Trust,Trust,Managed Portfolio,Inactive,North America,United States,ops@singhlegacy.com,+1-896-943-2364,,2022-12-22,Moderate,1610164.71,RM-021,Verified,2024-07-10
+2026-12-07 09:25:17 WARNING Malformed row 1558: expected 16 fields but found 17 -> MCM-000255,Ivanova Charitable Trust,Trust,Brokerage,Active,LATAM,Colombia,finance@ivanovacharitable.com,+57-512-187-5871,,2023-11-21,Moderate,3864165.71,RM-016,Verified,2026-02-22,UNEXPECTED_VALUE
+2026-12-07 09:25:17 WARNING Malformed row 1732: expected 16 fields but found 17 -> MCM-000516,Rafael Rossi,Individual,Brokerage,Active,EMEA,United Kingdom,rafael.rossi58@outlook.com,+44-232-708-6492,1955-07-16,2025-07-15,Moderate,48925.31,,Verified,2026-04-27,UNEXPECTED_VALUE
+2026-12-07 09:25:17 WARNING Malformed row 1826: expected 16 fields but found 9 -> MCM-000966,Pinnacle Pension Trust,Institutional,Brokerage,Inactive,North America,Mexico,ops@pinnaclepension.com,+52-944-532-6117
+2026-12-07 09:25:17 WARNING Malformed row 1895: expected 16 fields but found 17 -> MCM-001785,Rafael Schmidt,Individual,Brokerage,Active,APAC,India,rafael.schmidt926@gmail.com,+91-314-880-6878,1964-01-04,2022-01-14,Moderate,338579.04,,Verified,2024-03-27,UNEXPECTED_VALUE
+2026-12-07 09:25:17 WARNING Malformed row 1979: expected 16 fields but found 17 -> MCM-000375,Apex, Living Trust,Trust,Managed Portfolio,Active,North America,Mexico,admin@apexliving.com,+52-879-152-9136,,2025-06-30,Moderate,6793522.36,RM-033,Verified,2025-10-23
+2026-12-07 09:25:17 WARNING Malformed row 2019: expected 16 fields but found 17 -> MCM-001258,Sterling, Technologies Corp 513,Corporate,Managed Portfolio,Active,LATAM,Argentina,ops@sterlingtechnologies.com,+54-753-460-2959,,2011-04-19,Conservative,1602448.82,RM-012,Verified,2024-05-27
+2026-12-07 09:25:17 INFO Valid Records: 1140
+2026-12-07 09:25:17 SEVERE INVALID_RELATIONSHIP_MANAGER_ID: 25
+2026-12-07 09:25:17 SEVERE COUNTRY_REGION_MISMATCH: 62
+2026-12-07 09:25:17 SEVERE REGISTRATION_DATE_AFTER_SNAPSHOT: 26
+2026-12-07 09:25:17 SEVERE INVALID_REGION: 102
+2026-12-07 09:25:17 SEVERE INCORRECT_PORTFOLIO_VALUE: 26
+2026-12-07 09:25:17 SEVERE CLIENT_UNDER_18: 30
+2026-12-07 09:25:17 SEVERE INCORRECT_ACCOUNT_TYPE_FOR_CLIENT_TYPE: 24
+2026-12-07 09:25:17 SEVERE INVALID_ACCOUNT_TYPE: 74
+2026-12-07 09:25:17 SEVERE MISSING_ACCOUNT_TYPE: 54
+2026-12-07 09:25:17 SEVERE INVALID_EMAIL: 54
+2026-12-07 09:25:17 SEVERE INCORRECT_RISK_PROFILE_FOR_ACCOUNT_TYPE: 27
+2026-12-07 09:25:17 SEVERE INVALID_CLIENT_ID: 23
+2026-12-07 09:25:17 SEVERE INVALID_PHONE_NUMBER: 23
+2026-12-07 09:25:17 SEVERE MISSING_EMAIL: 50
+2026-12-07 09:25:17 SEVERE KYC_REVIEW_DATE_NOT_WITHIN_ACCEPTED_RANGE: 50
+2026-12-07 09:25:17 SEVERE MISSING_REGION: 46
+2026-12-07 09:25:17 SEVERE ERROR_DETECTED_A_DOB: 75
+2026-12-07 09:25:17 SEVERE MISSING_DOB: 49
+2026-12-07 09:25:17 SEVERE INVALID_PORTFOLIO_VALUE: 105
+2026-12-07 09:25:17 SEVERE MISSING_PORTFOLIO_VALUE: 28
+2026-12-07 09:25:17 SEVERE MISSING_RISK_PROFILE: 24
+2026-12-07 09:25:17 SEVERE MISSING_KYC_STATUS: 23
+2026-12-07 09:25:17 SEVERE INVALID_REGISTRATION_DATE: 66
+2026-12-07 09:25:17 SEVERE DUPLICATE_CLIENT_ID: 93
+2026-12-07 09:25:17 SEVERE INVALID_RISK_PROFILE: 47
+2026-12-07 09:25:17 INFO TOTAL ERRORS: 1206
